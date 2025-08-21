@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 2rem auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    footer a {
+      color: #1e90ff;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <p>Graphic Designer | Visual Creator</p>
+  </header>
+
+  <div class="container">
+    <h2>My Work</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/400x300" alt="Project 1">
+      <img src="https://via.placeholder.com/400x300" alt="Project 2">
+      <img src="https://via.placeholder.com/400x300" alt="Project 3">
+      <img src="https://via.placeholder.com/400x300" alt="Project 4">
+    </div>
+  </div>
+
+  <footer>
+    <p>Contact me: 
+      <a href="mailto:youremail@example.com">Email</a> | 
+      <a href="https://www.instagram.com/" target="_blank">Instagram</a> | 
+      <a href="https://www.behance.net/" target="_blank">Behance</a>
+    </p>
+  </footer>
+</body>
+</html>
